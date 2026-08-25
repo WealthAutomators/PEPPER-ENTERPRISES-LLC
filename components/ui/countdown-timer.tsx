@@ -41,7 +41,7 @@ export function CountdownTimer({ endTime, className }: CountdownTimerProps) {
             <span className="flex h-10 w-10 items-center justify-center rounded-md bg-primary text-sm font-semibold text-white">
               {pad(unit.value)}
             </span>
-            <span className="mt-1 text-[10px] uppercase tracking-wider text-muted-foreground">
+            <span className="mt-1 text-[10px] uppercase tracking-wider text-white/55">
               {unit.label}
             </span>
           </div>

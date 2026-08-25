@@ -1,29 +1,32 @@
-import { Headphones, RotateCcw, Shield, Star, Truck } from "lucide-react";
+import { Layers, ShoppingBag, Sparkles, Zap } from "lucide-react";
 import { features } from "@/data/homepage";
 import { Container } from "@/components/ui/container";
 
 const iconMap = {
-  truck: Truck,
-  shield: Shield,
-  rotate: RotateCcw,
-  headphones: Headphones,
-  star: Star,
+  layers: Layers,
+  sparkles: Sparkles,
+  "shopping-bag": ShoppingBag,
+  zap: Zap,
 };
 
 export function FeaturesRow() {
   return (
-    <section className="border-y border-border bg-card py-10 md:py-12">
+    <section className="border-y border-border bg-card py-14 md:py-16">
       <Container>
-        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="mb-10 max-w-xl">
+          <h2 className="font-display text-4xl text-charcoal md:text-5xl">WHY PEPPER?</h2>
+          <p className="mt-2 text-muted-foreground">A cleaner way to shop a broader marketplace.</p>
+        </div>
+        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {features.map((feature) => {
-            const Icon = iconMap[feature.icon as keyof typeof iconMap] || Truck;
+            const Icon = iconMap[feature.icon as keyof typeof iconMap] || Sparkles;
             return (
-              <div key={feature.id} className="flex flex-col items-center text-center">
-                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 transition-colors duration-300 hover:bg-accent/10">
+              <div key={feature.id} className="border-l border-border pl-5">
+                <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-md bg-primary/10">
                   <Icon className="h-5 w-5 text-primary" />
                 </div>
-                <h3 className="text-sm font-semibold">{feature.title}</h3>
-                <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{feature.description}</p>
+                <h3 className="font-heading text-base font-semibold text-charcoal">{feature.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{feature.description}</p>
               </div>
             );
           })}

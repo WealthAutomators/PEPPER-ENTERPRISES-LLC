@@ -8,110 +8,159 @@ export const heroSlides: HeroSlide[] = [
   {
     id: "1",
     image: "/hero/hero-1.jpg",
-    headline: "Everything Your Home Needs, All in One Place.",
+    headline: "A LITTLE\nMORE BOLD.",
     description:
-      "Shop electronics, home essentials, toys, beauty products, kitchen accessories and more at prices you'll love.",
-    ctaText: "Shop Collection",
+      "Everyday products, useful upgrades and unexpected finds, all in one place.",
+    ctaText: "SHOP THE COLLECTION",
     ctaLink: "/shop",
-    secondaryCtaText: "Today's Deals",
-    secondaryCtaLink: "/shop?sale=true",
+    secondaryCtaText: "SEE TODAY'S FINDS",
+    secondaryCtaLink: "/new-arrivals",
   },
 ];
+
+export const heroCutoutImage = "/hero/hero-cutout.jpg";
 
 export const features: Feature[] = [
   {
     id: "1",
-    icon: "truck",
-    title: "Fast Shipping",
-    description: "Free shipping on orders over $75. Delivered in 3–5 business days.",
+    icon: "layers",
+    title: "More Choice",
+    description: "A broad marketplace spanning home, travel, beauty, tech, and more.",
   },
   {
     id: "2",
-    icon: "shield",
-    title: "Secure Checkout",
-    description: "Your payment information is protected with industry-standard encryption.",
+    icon: "sparkles",
+    title: "Smart Value",
+    description: "Quality picks at prices that feel fair — without the noise.",
   },
   {
     id: "3",
-    icon: "rotate",
-    title: "Easy Returns",
-    description: "Hassle-free 30-day returns on most items. We make it simple.",
+    icon: "shopping-bag",
+    title: "Easy Shopping",
+    description: "Clear navigation, fast search, and a cart that just works.",
   },
   {
     id: "4",
-    icon: "headphones",
-    title: "Customer Support",
-    description: "Our friendly team is available Mon–Fri to help with orders and questions.",
-  },
-  {
-    id: "5",
-    icon: "star",
-    title: "Trusted Quality",
-    description: "Every product is carefully selected for quality, value, and reliability.",
+    icon: "zap",
+    title: "Fresh Finds",
+    description: "New arrivals and curated edits that keep things interesting.",
   },
 ];
 
 export const dealsEndTime = new Date(Date.now() + 1000 * 60 * 60 * 18).toISOString();
 
 export const homepageDealsSlugs = [
-  "wireless-earbuds",
-  "electric-kettle",
-  "air-fryer",
-  "dog-bed",
+  "ceramic-nonstick-skillet",
+  "modular-usb-c-hub",
+  "linen-duvet-cover",
+  "packing-cubes-set",
   "bath-towel-set",
-  "sunglasses-classic",
+  "weighted-eye-mask",
 ] as const;
 
 export const homepageBestsellerSlugs = [
-  "wireless-earbuds",
-  "bluetooth-speaker",
+  "portable-led-projector",
+  "electric-kettle",
   "bath-towel-set",
   "yoga-mat",
-  "kids-learning-tablet",
-  "coffee-grinder",
+  "air-fryer",
   "dog-bed",
-  "electric-kettle",
+  "canvas-weekend-tote",
+  "immersion-blender-pro",
 ] as const;
 
 export const homepageFeaturedSlugs = [
-  "wireless-earbuds",
-  "electric-kettle",
-  "bath-towel-set",
-  "kids-learning-tablet",
-  "standing-desk-lamp",
-  "air-fryer",
-  "yoga-mat",
-  "dog-bed",
-  "coffee-grinder",
-  "bluetooth-speaker",
+  "portable-led-projector",
+  "ceramic-nonstick-skillet",
+  "linen-duvet-cover",
+  "clay-mask-trio",
+  "desk-cable-tray",
+  "camping-lantern-rechargeable",
+  "magnetic-tile-set",
+  "packing-cubes-set",
+] as const;
+
+export const homepagePepperPicksSlugs = [
+  "portable-led-projector",
+  "linen-duvet-cover",
+  "clay-mask-trio",
+  "interactive-puzzle-feeder",
+  "neck-support-travel-pillow",
 ] as const;
 
 export const homepageNewArrivalSlugs = [
-  "stem-robot-kit",
-  "vitamin-c-serum-set",
-  "baby-monitor",
-  "foam-roller",
+  "modular-usb-c-hub",
+  "bamboo-bath-mat",
+  "mineral-lip-care-set",
+  "underbed-storage-bins",
+  "jump-rope-smart",
+  "picnic-blanket-waterproof",
 ] as const;
+
+export const shopByMoments = [
+  {
+    id: "1",
+    title: "SLOW MORNING",
+    description: "Soft light, better coffee, calmer starts.",
+    image: "/banners/moment-morning.jpg",
+    href: "/shop?search=morning",
+  },
+  {
+    id: "2",
+    title: "BUSY WORKDAY",
+    description: "Desk upgrades that keep you moving.",
+    image: "/banners/moment-work.jpg",
+    href: "/categories/office-supplies",
+  },
+  {
+    id: "3",
+    title: "WEEKEND MODE",
+    description: "Outdoor gear and easy reset energy.",
+    image: "/banners/moment-weekend.jpg",
+    href: "/categories/sports-outdoors",
+  },
+  {
+    id: "4",
+    title: "FRESH SPACE",
+    description: "Storage, lighting, and room refreshes.",
+    image: "/banners/moment-space.jpg",
+    href: "/categories/storage-lighting",
+  },
+  {
+    id: "5",
+    title: "ON THE GO",
+    description: "Travel kits built for lighter packing.",
+    image: "/banners/moment-travel.jpg",
+    href: "/categories/travel",
+  },
+  {
+    id: "6",
+    title: "FAMILY TIME",
+    description: "Toys, games, and shared moments.",
+    image: "/banners/moment-family.jpg",
+    href: "/categories/toys-games",
+  },
+];
 
 export const promotionalBanner: PromoBanner = {
   id: "1",
-  title: "Upgrade Your Everyday Living",
+  title: "THE EVERYDAY EDIT",
   description:
-    "Discover premium products for every room in your home, from smart electronics to comfortable essentials, all in one place.",
-  buttonText: "Shop Deals",
-  buttonLink: "/shop?sale=true",
+    "Small upgrades. Better routines. More things you'll actually use.",
+  buttonText: "SHOP THE EDIT",
+  buttonLink: "/shop",
   image: "/banners/featured.jpg",
 };
 
 export const aboutSection = {
-  title: "Shopping Made Easy.",
+  title: "WHY PEPPER?",
   description:
-    "AAM Partners LLC brings together quality products across multiple categories, helping families find everything they need in one trusted online marketplace. We focus on affordability, reliability, and a smooth shopping experience from browsing to checkout.",
+    "PEPPER ENTERPRISES LLC is a confident modern marketplace — broad selection, clear value, and a shopping experience that feels fresh without the clutter.",
   checklist: [
-    "Wide selection across 12+ categories",
-    "Competitive prices on everyday essentials",
-    "Fast, reliable shipping nationwide",
-    "Dedicated customer support team",
+    "Wide selection across everyday categories",
+    "Smart pricing on useful upgrades",
+    "Fresh finds added regularly",
+    "Easy browsing from search to checkout",
   ],
   buttonText: "Learn More About Us",
   buttonLink: "/about",
@@ -119,11 +168,11 @@ export const aboutSection = {
 };
 
 export const featuredCollection = {
-  title: "Featured Products",
+  title: "THE EVERYDAY EDIT",
   description:
-    "Hand-picked favorites across electronics, home, beauty, and more — everything you need in one marketplace.",
+    "Small upgrades. Better routines. More things you'll actually use.",
   bannerImage: "/banners/featured.jpg",
-  categorySlug: "electronics",
+  categorySlug: "home-kitchen",
 };
 
 export const bestSellerTabs = [
@@ -131,12 +180,12 @@ export const bestSellerTabs = [
   { label: "Electronics", slug: "electronics" },
   { label: "Home & Kitchen", slug: "home-kitchen" },
   { label: "Beauty", slug: "beauty" },
-  { label: "Sports", slug: "sports-outdoors" },
+  { label: "Outdoor", slug: "sports-outdoors" },
 ];
 
 export const newsletter = {
-  title: "Get Exclusive Deals Before Everyone Else",
-  description: "Subscribe for discounts, new arrivals, and weekly offers.",
+  title: "GET A LITTLE MORE.",
+  description: "New arrivals, useful finds and deals worth checking out.",
   placeholder: "Enter your email address",
   buttonText: "Subscribe",
 };
