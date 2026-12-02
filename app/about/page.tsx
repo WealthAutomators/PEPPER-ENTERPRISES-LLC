@@ -30,7 +30,7 @@ export default function AboutPage() {
               attitude — everyday products, useful upgrades, and unexpected finds, all in one place.
             </p>
             <p className="mt-4">
-              Based in Canton, Michigan, we curate across electronics, home, beauty, travel, outdoor,
+              We curate across electronics, home, beauty, travel, outdoor,
               family, and more. The brand is bold and clean; the catalog stays broad on purpose.
             </p>
           </PageSection>
