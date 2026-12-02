@@ -27,7 +27,7 @@ export const testimonials: Testimonial[] = [
     name: "Jordan P.",
     rating: 5,
     text: "We reach for the Rechargeable Camping Lantern at the end of the day almost daily. Sturdy, easy to use, and IPX4 weather ready turned out to be genuinely useful.",
-    location: "Canton, MI",
+    location: "Austin, TX",
   },
   {
     id: "5",
